@@ -1,35 +1,44 @@
 <!DOCTYPE html>
-<html lang=en>
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Jonathan Flores</title>
-		<link rel="stylesheet" href="/vgui/styles/greensteam/greensteam.css" />
-	</head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonathan Flores</title>
+  <link rel="stylesheet" href="/vgui/styles/greensteam/greensteam.css" />
+  <link rel="stylesheet" href="src/assets/style.css" />
+</head>
 
-	
+<body>
+  <nav class="topbar">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
 
-	<main>
-		<nav>
-			<li><a>Home</a></li>
-			<li><a>About</a></li>
-			<li><a href="hobbies">Hobbies</a>
-				<ul class=dropdown>
-					<li><a>Photography</a></li>
-					<li><a>Winebrewing</a></li>
-					<li><a>Teaching</a></li>
-				</ul>
-			</li>
+      <li class="has-dropdown">
+        <a href="#">Hobbies</a>
+        <ul class="dropdown">
+          <li><a href="#">Photography</a></li>
+          <li><a href="#">Winebrewing</a></li>
+          <li><a href="#">Teaching</a></li>
+        </ul>
+      </li>
 
-			<li><a href="projects">Projects</a>
-				<ul class=dropdown>
-					<li><a>Amalgamix</a></li>
-					<li><a>Option 2</a></li>
-					<li><a>Option 3</a></li>
-				</ul>
-			</li>
-		</nav>
+      <li class="has-dropdown">
+        <a href="#">Projects</a>
+        <ul class="dropdown">
+          <li><a href="#">AmalgaMix</a></li>
+          <li><a href="#">Option 2</a></li>
+          <li><a href="#">Option 3</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
 
-		
-	</main>
+  <main class="page-content">
+    <div class="content-box">
+      <h1>Jonathan Flores</h1>
+      <p>Your content goes here.</p>
+    </div>
+  </main>
+</body>
 </html>
