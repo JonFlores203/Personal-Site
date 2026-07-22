@@ -8,7 +8,7 @@ export const projects = [
     status: "Active",
     description: "A time-series Fermentation prediction tool. Focused for at home brewers looking to gain insight into their fermentation process.",
     tags: ["Python", "Nixtla", "Scikit-learn", "Pandas", "Matplotlib"],
-    link: "https://github.com/Jonathan7200/MeadMetrics",
+    link: "https://github.com/JonFlores203/MeadMetrics",
     icon: Code2,
   },
   {
@@ -16,7 +16,7 @@ export const projects = [
     status: "Archived",
     description: "AmalgaMix is a Machine Learning full-stack application that connects to Spotify, analyzes playlists, and generates personalized recommendations.",
     tags: ["Keras", "FastAPI", "PyTorch", "React", "Node.js", "Spotify API"],
-    link: "https://github.com/Jonathan7200/AmalgaMix",
+    link: "https://github.com/JonFlores203/AmalgaMix",
     icon: FlaskConical,
   },
   {
@@ -24,7 +24,7 @@ export const projects = [
     status: "Archived",
     description: "An experimental tool I built to learn a new pattern. Kept here for posterity.",
     tags: ["Experiment", "CLI"],
-    link: "https://github.com/Jonathan7200/PicTune",
+    link: "https://github.com/JonFlores203/PicTune",
     icon: FlaskConical,
   },
   {

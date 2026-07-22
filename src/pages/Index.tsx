@@ -13,13 +13,14 @@ import PhotoGallery from "@/components/PhotoGallery.jsx";
 import IconChip from "@/components/IconChip.jsx";
 import { projects } from "@/data/projects.js";
 import { blogs } from "@/data/blogs.js";
-import { photos } from "@/data/photos.js";
+import { photos } from "@/data/photo_section.js";
+import { photo_icons } from "@/data/photo_icons.js";
 import { links } from "@/data/links.js";
 import "@/styles/retro.css";
 
 
 // IMAGES 
-const profilePhoto = photos.find((photo) => photo.id === "profile");
+const profilePhoto = photo_icons.find((photo) => photo.id === "profile");
 
 
 

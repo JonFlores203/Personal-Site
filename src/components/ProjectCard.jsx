@@ -25,7 +25,11 @@ export default function ProjectCard({ project }) {
       {link && (
         <div>
           <a href={link} target="_blank" rel="noreferrer noopener">
-            Open &gt;
+            Learn More &gt;
+          </a>
+          
+          <a href={link} target="_blank" rel="noreferrer noopener">
+            GitHub &gt;
           </a>
         </div>
       )}
