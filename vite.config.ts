@@ -5,9 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  // GitHub Pages: set this to "/<repo-name>/" when deploying.
-  // Use "/" for username.github.io repos or custom domains.
-  // base: "/my-portfolio/",
+  base: "./",
   server: {
     host: "::",
     port: 8080,

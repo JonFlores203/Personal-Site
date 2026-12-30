@@ -5,7 +5,7 @@
 export default function Window({ title, children, headless = false, className = "", id }) {
   const cls = `window${headless ? " headless" : ""}${className ? " " + className : ""}`;
   return (
-    <section id={id} className={cls} data-title={title || ""}>
+    <section aria-label={title} id={id} className={cls} data-title={title || ""}>
       {children}
     </section>
   );

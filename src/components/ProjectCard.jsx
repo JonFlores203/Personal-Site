@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import IconChip from "./IconChip.jsx";
 
 // Single project card. Data comes from src/data/projects.js
@@ -22,20 +23,10 @@ export default function ProjectCard({ project }) {
           <span key={t} className="tag">{t}</span>
         ))}
       </div>
-      {pagelink && (
-        <div>
-          <a href={pagelink} target="_blank" rel="noreferrer noopener">
-            Learn More &gt;
-          </a>
-        </div>
-      )}
-      {gitlink && (
-        <div>
-          <a href={gitlink} target="_blank" rel="noreferrer noopener">
-            GitHub &gt;
-          </a>
-        </div>
-      )}
+      <div className="hero-actions">
+        {pagelink && <Link to={pagelink}>Project notes →</Link>}
+        {gitlink && <a href={gitlink} aria-label={`${title} on GitHub`}>GitHub ↗</a>}
+      </div>
     </div>
   );
 }
